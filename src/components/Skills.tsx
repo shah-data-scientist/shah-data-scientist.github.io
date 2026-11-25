@@ -88,7 +88,7 @@ export default function Skills() {
               'Transfer Learning',
               'Instruction Tuning',
               'RAG Architecture Design',
-              'Multi-agent System Design',
+              'Agentic Workflow Design',
               'CRISP-DM',
             ].map((skill) => (
               <span

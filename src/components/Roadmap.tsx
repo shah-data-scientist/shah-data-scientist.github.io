@@ -24,7 +24,7 @@ export default function Roadmap() {
           Towards Rounded AI Governance
         </h2>
         <p className="text-slate-400 mb-3 max-w-2xl">
-          LLM fine-tuning, multi-agent systems, RAG evaluation, drift monitoring, EU AI Act
+          LLM fine-tuning, agentic workflows, RAG evaluation, drift monitoring, EU AI Act
           conformity assessment, and LLM red-teaming are all shipped. Two additions would
           complete the profile for the broadest senior AI Governance mandate:
         </p>

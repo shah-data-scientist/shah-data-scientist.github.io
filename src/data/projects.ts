@@ -64,7 +64,7 @@ employees, not model failure).`,
     domain: 'Sports Analytics / Agentic AI',
     domainColor: 'blue',
     description:
-      'Full agentic AI system built on LangGraph: 4 specialised agents (Orchestrator, DataRetrieval, Analysis, Report) with tool use, typed StateGraph, and LangSmith end-to-end observability (@traceable spans on every LLM call, separate projects per agent). Hybrid RAG backend combining SQL generation and FAISS vector search. LangSmith 4-metric evaluation (routing, sql_accuracy, correctness, is_error): 91.7% LangGraph routing, correctness 0.875 (Claude Haiku 4.5 judge). 688 automated tests.',
+      'Agentic assistant for NBA statistics: a router agent chooses between a LangChain SQL agent (ReAct loop: schema exploration, query generation and self-correction), FAISS vector search, or both. Optional LangGraph mode runs a fixed 4-step pipeline on a typed StateGraph (orchestration, data retrieval, analysis, report), 3 of the steps LLM-driven. LangSmith end-to-end observability (@traceable spans on every LLM call). LangSmith 4-metric evaluation (routing, sql_accuracy, correctness, is_error): 91.7% LangGraph routing, correctness 0.875 (Claude Haiku 4.5 judge). 688 automated tests.',
     metrics: [
       { label: 'LG Routing', value: '91.7%' },
       { label: 'LG Correctness', value: '0.875' },
