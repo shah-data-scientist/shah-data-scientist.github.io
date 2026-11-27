@@ -115,7 +115,7 @@ employees, not model failure).`,
     domain: 'Financial Services / AI Governance',
     domainColor: 'yellow',
     description:
-      'End-to-end credit default prediction (LightGBM, 189 features, ROC-AUC 0.832, −47% business cost vs baseline). Full EU AI Act conformity assessment under Annex III Point 5(b) HIGH-RISK — covering Articles 9–15: risk management, data governance, transparency, human-in-the-loop oversight, and fairness testing across gender, age, education, and income type (gender DIR 0.612, calibration bias < 0.002). ONNX Runtime 55× inference speedup, automated drift detection (KS, PSI), 459 tests, MLflow v3.6, full CI/CD.',
+      'End-to-end credit default prediction (LightGBM, 189 features, ROC-AUC 0.832, −47% business cost vs baseline). Full EU AI Act conformity assessment under Annex III Point 5(b) HIGH-RISK — covering Articles 9–15: risk management, data governance, transparency, human-in-the-loop oversight, and fairness testing across gender, age, education, and income type (gender DIR 0.612, calibration bias < 0.002). ONNX Runtime 55× inference speedup, automated drift detection (KS test), 459 tests, MLflow v3.6, full CI/CD.',
     metrics: [
       { label: 'ROC-AUC', value: '0.832' },
       { label: 'ONNX Speedup', value: '55×' },
