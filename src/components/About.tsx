@@ -19,7 +19,7 @@ export default function About() {
               and have built 9 end-to-end AI/ML projects — data pipeline through to
               deployable system (API, tests, containerisation) — including an{' '}
               <span className="text-emerald-400">IAM anomaly detection platform</span>{' '}
-              that applies NMF role mining and XGBoost drift scoring to access review workflows.
+              that applies NMF role mining and cosine-similarity drift scoring to access review workflows.
             </p>
           </div>
 

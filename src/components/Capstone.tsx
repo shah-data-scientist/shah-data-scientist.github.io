@@ -1,19 +1,19 @@
 export default function Capstone() {
   const results = [
-    { metric: 'XGBoost ROC-AUC', value: '0.694 ± 0.010', note: 'Proxy labels (access denials)' },
-    { metric: 'Roles Mined (k)', value: '15', note: 'BIC-optimised, A–O named' },
-    { metric: 'NMF Coverage Rate', value: '35.1%', note: 'Top-50 threshold; expected >60% at top-200' },
-    { metric: 'Fleet High Drift Rate', value: '76.8%', note: 'Requires threshold recalibration' },
-    { metric: 'Balanced Risk Score (mean)', value: '0.5965', note: 'Normalises after recalibration' },
-    { metric: 'API Latency (drift score)', value: '< 10ms', note: 'Per (employee, system) pair' },
+    { metric: 'User × System Matrix', value: '340 × 7,226', note: 'Granted-only accesses, UCI Employee Access' },
+    { metric: 'Roles Mined (k)', value: '15', note: 'BIC-optimised NMF' },
+    { metric: 'Reconstruction MSE', value: '0.0033', note: 'X vs W·H' },
+    { metric: 'Cluster Separation', value: '0.740', note: 'Same-cluster drift 0.18 vs cross-cluster 0.92' },
+    { metric: 'Self-Consistency Gap', value: '0.519', note: 'Own-system drift 0.34 vs non-access 0.86' },
+    { metric: 'High Drift on Own Systems', value: '13.9%', note: 'Reflects mixed-profile employees, not model failure' },
   ]
 
   const phases = [
-    { phase: 'Phase 1', name: 'Data Pipeline', status: 'done', desc: 'Download UCI dataset, preprocess, build 343×7,518 matrix' },
+    { phase: 'Phase 1', name: 'Data Pipeline', status: 'done', desc: 'Download UCI dataset, preprocess, build 340×7,226 matrix' },
     { phase: 'Phase 2', name: 'NMF Role Mining', status: 'done', desc: 'BIC-optimised k=15, soft membership weights W and H' },
-    { phase: 'Phase 3', name: 'Drift Scorer + XGBoost', status: 'done', desc: 'Hybrid rule + classifier with SHAP explanations' },
-    { phase: 'Phase 4', name: 'FastAPI + Streamlit', status: 'done', desc: '3-page dashboard, 7 REST endpoints, fleet analytics' },
-    { phase: 'Phase 5', name: 'Docker + PostgreSQL + Redis', status: 'done', desc: 'Full containerised stack, simulation persistence, audit trail' },
+    { phase: 'Phase 3', name: 'NMF Drift Scorer', status: 'done', desc: 'Cosine-similarity drift score with plain-language explanations; supervised XGBoost rejected (denial labels are not anomalies)' },
+    { phase: 'Phase 4', name: 'FastAPI + Streamlit', status: 'done', desc: '3-page dashboard, 11 REST endpoints, fleet analytics' },
+    { phase: 'Phase 5', name: 'Docker + SQLite + Redis', status: 'done', desc: '4-service containerised stack, simulation history, audit trail' },
     { phase: 'Phase 6', name: 'Auth + LDAP + Retraining', status: 'deferred', desc: 'OAuth2/JWT, Active Directory enrichment, scheduled retraining' },
   ]
 
@@ -51,13 +51,11 @@ export default function Capstone() {
 │ /analytics│  │ 03 Simulate│
 └──┬──────┬─┘  └────────────┘
    │      │
-┌──▼───┐ ┌▼──────────┐
-│Redis │ │ PostgreSQL │
-│cache │ │ Simulations│
-│ 24h  │ │ Audit Log  │
-└──────┘ └────────────┘
-   ↑
-Alembic migrate (startup)`}
+┌──▼───┐ ┌▼───────────┐
+│Redis │ │   SQLite    │
+│cache │ │ Simulations │
+│ 24h  │ │ Audit Log   │
+└──────┘ └─────────────┘`}
           </pre>
         </div>
 
