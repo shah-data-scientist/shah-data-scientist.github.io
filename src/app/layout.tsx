@@ -4,7 +4,7 @@ import './globals.css'
 export const metadata: Metadata = {
   title: 'Shahul SHAIK — Senior IT Audit & AI Governance Expert',
   description:
-    'Portfolio of Shahul SHAIK — CISA and AAIA-certified IT Audit & AI Governance expert with a Master\'s in Data Science, ML and AI and 12 end-to-end AI/ML projects.',
+    'Portfolio of Shahul SHAIK — IT Audit & AI Governance expert. CISA (ISACA, 2025) · AAIA™ Advanced in AI Audit (ISACA, 2026). Master\'s-level qualification (RNCP Level 7) in Data Science & Machine Learning, OpenClassrooms, 2026. 9 end-to-end AI/ML projects.',
   keywords: [
     'IT Audit',
     'AI Governance',
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
   openGraph: {
     title: 'Shahul SHAIK — Senior IT Audit & AI Governance Expert',
-    description: 'CISA and AAIA-certified IT Audit & AI Governance expert — Master\'s in Data Science, ML and AI, 12 end-to-end AI/ML projects from data pipeline to deployable system.',
+    description: 'IT Audit & AI Governance expert — CISA (ISACA, 2025) · AAIA™ Advanced in AI Audit (ISACA, 2026) · Master\'s-level qualification (RNCP Level 7) in Data Science & Machine Learning, OpenClassrooms, 2026 — 9 end-to-end AI/ML projects from data pipeline to deployable system.',
     type: 'website',
   },
 }

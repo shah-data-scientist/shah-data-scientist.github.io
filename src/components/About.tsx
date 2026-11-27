@@ -11,12 +11,12 @@ export default function About() {
             <p>
               I work at the intersection of{' '}
               <span className="text-slate-200 font-semibold">IT audit, GRC, and AI governance</span>.
-              CISA-certified (2025) and AAIA™ Advanced in AI Audit certified (2026), both from ISACA.
+              Certifications: CISA (ISACA, 2025) · AAIA™ Advanced in AI Audit (ISACA, 2026).
             </p>
             <p>
               Alongside those credentials I hold a{' '}
-              <span className="text-slate-200 font-semibold">Master's in Data Science, ML and AI</span>{' '}
-              and have built 12 end-to-end AI/ML projects — data pipeline through to
+              <span className="text-slate-200 font-semibold">Master's-level qualification (RNCP Level 7) in Data Science &amp; Machine Learning, OpenClassrooms, 2026</span>{' '}
+              and have built 9 end-to-end AI/ML projects — data pipeline through to
               deployable system (API, tests, containerisation) — including an{' '}
               <span className="text-emerald-400">IAM anomaly detection platform</span>{' '}
               that applies NMF role mining and XGBoost drift scoring to access review workflows.

@@ -44,7 +44,7 @@ export default function Skills() {
         <p className="text-emerald-400 font-mono text-sm tracking-wider mb-3">02 / skills</p>
         <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Expertise Stack</h2>
         <p className="text-slate-500 mb-12 max-w-xl">
-          Audit and GRC expertise combined with Master-level AI/ML engineering credentials.
+          Audit and GRC expertise combined with a Master's-level qualification (RNCP Level 7) in Data Science &amp; Machine Learning, OpenClassrooms, 2026.
         </p>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">

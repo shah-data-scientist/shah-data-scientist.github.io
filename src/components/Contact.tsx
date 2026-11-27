@@ -35,7 +35,7 @@ export default function Contact() {
               <div className="text-slate-300 font-medium text-sm group-hover:text-white transition-colors">GitHub</div>
               <div className="text-slate-500 text-xs mt-0.5">shah-data-scientist</div>
             </div>
-            <span className="text-slate-600 text-xs font-mono">12 projects ↗</span>
+            <span className="text-slate-600 text-xs font-mono">9 projects ↗</span>
           </a>
         </div>
 
